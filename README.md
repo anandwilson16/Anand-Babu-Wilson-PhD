@@ -1,2 +1,2 @@
-# Anand-Babu-Wilson-PhD
+# Anand Babu Wilson PhD
 PhD graduate
